@@ -55,7 +55,7 @@ Dijital menüyü yalnızca kağıdın taranmış hali gibi görmeyin. Fiyat değ
 
 ## Personel ve müşteri iletişimi
 
-Garson ve kasa için tek cümlelik netlik yeterli: menü telefon kamerasıyla açılır, uygulama gerekmez. Yaşlı veya yabancı misafirde bu cümle takılmayı azaltır. QR’yi “istemeyen müşteri” için kasada kısa bir kağıt menü veya tek sayfa özet bulundurmak, ilk günlerde gerginliği düşürür.
+Garson ve kasa için tek cümlelik netlik yeterli: menü telefon kamerasıyla açılır, uygulama gerekmez. Yaşlı veya yabancı misafirde bu cümle takılmayı azaltır. QR’yi “istemeyen müşteri” için kasada kısa bir kâğıt menü veya tek sayfa özet bulundurmak, ilk günlerde gerginliği düşürür.
 
 Kısa bir prova gecesi veya personel toplantısında herkesin kendi telefonuyla menüyü bir kez açmasını isteyin. Böylece “şifre istiyor”, “sayfa dönmüyor” gibi geri bildirimler açılış öncesi gelir. Kasiyer, mutfak ekranı veya sipariş yazılımınız varsa menüdeki ürün adlarının mutfak dilindeki karşılığı konusunda da hizalama yapın; yazılı ile sözlü sipariş aynı ürünü işaret etmelidir.
 
@@ -122,4 +122,4 @@ Her başlığa bir sorumlu yazın.
 - [ ] Personel kısa QR kullanım cümlesini biliyor
 - [ ] Sosyal medya ve vitrin linkleri masadaki menü ile uyumlu
 
-Açılış günü yoğun olur; QR menü hazır değilse o yoğunluk hem mutfağa hem masaya yansır. İçeriği tek merkezden güncel tutmak, sahada küçük düzeltmelerle günü kurtarmayı kolaylaştırır. Bu işi TümMenü gibi bir dijital menü panelinde takip etmek, fiyat ve stok değişimlerinde kağıt kopyaları birbirinden koparmadan ilerlemenize yardım eder.
+Açılış günü yoğun olur; QR menü hazır değilse o yoğunluk hem mutfağa hem masaya yansır. İçeriği tek merkezden güncel tutmak, sahada küçük düzeltmelerle günü kurtarmayı kolaylaştırır. Bu işi TümMenü gibi bir dijital menü panelinde takip etmek, fiyat ve stok değişimlerinde kâğıt kopyaları birbirinden koparmadan ilerlemenize yardım eder.

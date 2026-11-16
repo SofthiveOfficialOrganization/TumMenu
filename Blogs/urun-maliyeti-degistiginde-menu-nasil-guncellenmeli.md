@@ -71,9 +71,9 @@ Yayını almadan önce test telefonuyla QR veya bağlantıyı açın. Kasa ekran
 
 Bursa’da merkezi mutfağı olan bir döner zincirinde şube şefleri sadece yerel içecek satırlarını değiştirir; ana ürün fiyatı merkezden yayınlanır. Bu ayrım, hızlı yerel düzeltmeyi merkezi disiplinle birleştirir.
 
-## Kağıt ve dijitalde tutarlılık
+## Kâğıt ve dijitalde tutarlılık
 
-Maliyet güncellemesi yapılıp kağıt menü eski kaldıysa misafir masada bir rakamı, kasada başkasını görür. Dijital menüde tek kaynak güncellenirse QR ile açılan sayfa yeni fiyatı gösterir; kağıt hâlâ eskiyse yine çelişki çıkar. Strateji seçin: ya kağıdı minimumda tutup dijitali ana kaynak yapın ya da baskı döngüsünü güncelleme takvimine bağlayın.
+Maliyet güncellemesi yapılıp kâğıt menü eski kaldıysa misafir masada bir rakamı, kasada başkasını görür. Dijital menüde tek kaynak güncellenirse QR ile açılan sayfa yeni fiyatı gösterir; kâğıt hâlâ eskiyse yine çelişki çıkar. Strateji seçin: ya kağıdı minimumda tutup dijitali ana kaynak yapın ya da baskı döngüsünü güncelleme takvimine bağlayın.
 
 Paket servis uygulamaları ayrı bir “fiyat dünyası”dır. Oradaki satır, masa menüsünden farklıysa yorumlarda “aldatıcı” tartışması çıkabilir. Mümkünse aynı gün, aynı mantıkla hizalanır.
 
@@ -134,7 +134,7 @@ Stokta olmayan ürünü güncel fiyatla açık bırakmak sipariş anında hayal 
 - [ ] Güncel maliyet ve hedef marj satır satır not edildi mi?
 - [ ] Fiyat, porsiyon veya içerik stratejisi seçildi mi; hangi ürünler “taşıyıcı”?
 - [ ] Yayın tarihi ve saati ekip içinde duyuruldu mu (garson-kasa-paket)?
-- [ ] Dijital menü, varsa kağıt menü ve paket kanalları aynı rakamı gösteriyor mu; test edildi mi?
+- [ ] Dijital menü, varsa kâğıt menü ve paket kanalları aynı rakamı gösteriyor mu; test edildi mi?
 - [ ] Kampanya görselleri ve eski indirim metinleri kaldırıldı mı?
 - [ ] Stokta olmayan ürünler pasif mi; açıklama alanları silinmedi mi?
 

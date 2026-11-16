@@ -17,7 +17,7 @@ Burada hedef basit: müşteri uygulama indirmeden telefon kamerasıyla menüye u
 
 ## Neden sadece “masanın ortasına yapıştırmak” yetmiyor?
 
-Yoğun saatte masa hızlı döner; peçete değişir, tepsi gelir, çocuk eli uzanır. Tek bir çıkartma bazen kaybolur, bazen yağlı parmakla silikleşir. Dijital menüyü kağıt menünün fotokopisi gibi değil, canlı bir bilgi merkezi gibi düşünürseniz yerleşim de ona göre planlanır: kod hem görülecek hem korunacak, hem de personelin “şu an doğru menü bu” demesine yardım edecek.
+Yoğun saatte masa hızlı döner; peçete değişir, tepsi gelir, çocuk eli uzanır. Tek bir çıkartma bazen kaybolur, bazen yağlı parmakla silikleşir. Dijital menüyü kâğıt menünün fotokopisi gibi değil, canlı bir bilgi merkezi gibi düşünürseniz yerleşim de ona göre planlanır: kod hem görülecek hem korunacak, hem de personelin “şu an doğru menü bu” demesine yardım edecek.
 
 Çok şubeli işletmelerde her şubenin fiyatı, ürünü ve kampanyası farklı olabilir. O zaman QR’nin arkasındaki linkin hangi şubeye ait olduğu kadar, masadaki kartın da doğru şubede durduğundan emin olmak gerekir. Boş kategori, eski fiyat, stokta olmayan ürün, yanlış görsel ve açıklamasız ürün küçük ayrıntı gibi durur; müşteri güvenini yavaş yavaş azaltır.
 
@@ -61,7 +61,7 @@ TümMenü tarafında restoran keşfi, kaynak merkezi, QR menü uygunluk testi, b
 
 ## Baskı ve malzeme seçimi: küçük farklar büyük sorunları önler
 
-QR kodun tasarımı kadar basıldığı yüzey de önemlidir. İnce kağıt üzerine parlak baskı kısa vadede ucuz görünür, ama masa silindikçe kenarları kıvrılır ve kod bulanıklaşır. Mat lamine kart, küçük akrilik stand veya dayanıklı PVC kart gibi seçenekler ilk maliyeti artırabilir; fakat sürekli yenileme ve müşteri şikâyetiyle kıyaslandığında daha sakin bir çözüm olabilir.
+QR kodun tasarımı kadar basıldığı yüzey de önemlidir. İnce kâğıt üzerine parlak baskı kısa vadede ucuz görünür, ama masa silindikçe kenarları kıvrılır ve kod bulanıklaşır. Mat lamine kart, küçük akrilik stand veya dayanıklı PVC kart gibi seçenekler ilk maliyeti artırabilir; fakat sürekli yenileme ve müşteri şikâyetiyle kıyaslandığında daha sakin bir çözüm olabilir.
 
 Kodun çevresinde boş alan bırakmak gerekir. Tasarımda logoyu, desenleri veya renkli arka planı koda fazla yaklaştırmak okuyucuyu zorlar. Restoranın marka rengi kullanılabilir, ama kod ile zemin arasındaki kontrast kaybolmamalıdır. Çok koyu masa üzerinde koyu çerçeve, gece servisinde telefonu zorlar.
 
@@ -105,7 +105,7 @@ Gerekirse eski kartları tarih notuyla değiştirin; ekip hangi kartın güncel 
 
 **Stokta olmayan ürünü menüde açık bırakıp sadece QR’yi düzeltmek sanmak:** QR doğru yere götürür ama içerik güncel değilse güven yine sarsılır. Stokta olmayan ürünü pasife almak veya not düşmek panel işidir; masadaki kartın tek başına çözüm olması beklenmez.
 
-**Sadece dijital menüye güvenip kağıt alternatifini tamamen körelmek:** Bazı müşteri telefonu sevmez veya şarjı biter; kasada yedek bir yönlendirme iyi kalır.
+**Sadece dijital menüye güvenip kâğıt alternatifini tamamen körelmek:** Bazı müşteri telefonu sevmez veya şarjı biter; kasada yedek bir yönlendirme iyi kalır.
 
 ## Kurulum öncesi hızlı kontrol
 

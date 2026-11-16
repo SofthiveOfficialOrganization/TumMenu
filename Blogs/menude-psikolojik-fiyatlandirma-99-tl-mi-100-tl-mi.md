@@ -74,7 +74,7 @@ Komisyonlu kanallarda görünen son tutar ile masa fiyatını kıyaslayan misafi
 - [ ] Kuruşlu gösterim ekranda okunaklı mı; hizalama ve punto kontrolünü yaptım.
 - [ ] Hedef müşteri profili “hızlı tek ürün mü, paylaşımlı hesap mı?” sorusuna göre fiyat stilini gözden geçirdim.
 
-Psikolojik fiyatlandırma, menünüzün tamamını belirleyen ana faktör değildir; ürün kalitesi, porsiyon, açıklama ve güncellik yanınızda yürümelidir. Fiyatı sık güncellediğiniz bir düzende bu işi tek merkezden yönetmek, dağınık Excel ve kağıt notlarından daha az hata çıkarır; bu süreç TümMenü gibi bir dijital menü panelinde kategori ve şube bazında daha kolay takip edilebilir.
+Psikolojik fiyatlandırma, menünüzün tamamını belirleyen ana faktör değildir; ürün kalitesi, porsiyon, açıklama ve güncellik yanınızda yürümelidir. Fiyatı sık güncellediğiniz bir düzende bu işi tek merkezden yönetmek, dağınık Excel ve kâğıt notlarından daha az hata çıkarır; bu süreç TümMenü gibi bir dijital menü panelinde kategori ve şube bazında daha kolay takip edilebilir.
 
 ## 99 ve yuvarlak fiyatı aynı menüde nasıl birlikte kullanabilirsiniz?
 

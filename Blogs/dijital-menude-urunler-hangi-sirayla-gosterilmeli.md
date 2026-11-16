@@ -69,7 +69,7 @@ Kısa bir iç mutfak notu: sıra değişince mutfak monitöründeki ürün sıra
 
 ## Sık yapılan hatalar
 
-En çok satan ürünü listenin dibine atmak, dijitalde de kağıttaki “son sayfa” tuzağıdır. Misafir yorulmadan oraya gelmeyebilir.
+En çok satan ürünü listenin dibine atmak, dijitalde de kâğıttaki “son sayfa” tuzağıdır. Misafir yorulmadan oraya gelmeyebilir.
 
 Her kategoriye “şefin önerisi” rozetini yapıştırmak rozetin anlamını bitirir. Rozet veya vurgu iki–üç üründe kalmalıdır.
 

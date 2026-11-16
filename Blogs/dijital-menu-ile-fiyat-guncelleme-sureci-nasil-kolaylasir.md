@@ -11,11 +11,11 @@ language: "tr-TR"
 
 # Dijital Menü ile Fiyat Güncelleme Süreci Nasıl Kolaylaşır?
 
-Ham madde, enerji veya personel maliyeti yükselince ilk panik genelde menüye yansır. Kağıt menüde bu, “acil baskı”, üstüne yapıştırılan küçük etiketler ve garsonların ağızdan ağıza farklı rakam söylemesi demektir. Misafir masada bir fiyatı, kasada başka bir fiyatı görünce güven kırılır; tartışma çıkar.
+Ham madde, enerji veya personel maliyeti yükselince ilk panik genelde menüye yansır. Kâğıt menüde bu, “acil baskı”, üstüne yapıştırılan küçük etiketler ve garsonların ağızdan ağıza farklı rakam söylemesi demektir. Misafir masada bir fiyatı, kasada başka bir fiyatı görünce güven kırılır; tartışma çıkar.
 
 Dijital menüde fiyat, merkezi bir ekrandan değişir. QR ile açılan sayfa, aynı gün yeni tutarı gösterebilir. İş yükü “her masaya yeni kart dağıtmak”tan “doğru satırı güncellemek”e kayar. Aşağıda bu süreci sadeleştiren adımlar ve sahadan örnekler var.
 
-## Kağıt menüde fiyat güncellemesi neden bu kadar yorucu?
+## Kâğıt menüde fiyat güncellemesi neden bu kadar yorucu?
 
 Baskı süresi vardır. Tasarımcıya dosya gider, onay bekler, matbaa sırasına girer. Bu arada mutfakta maliyet yine oynar. “Geçici çözüm” olarak sticker ve el yazısı devreye girer; menü estetiği bozulur, okunabilirlik düşer.
 
@@ -51,9 +51,9 @@ Fiyatı değiştirmeden önce üç soru işe yarar. Hangi ürünün maliyeti yü
 
 Bu soruları deftere yazmak şart değil; haftalık 10 dakikalık bir not yeter. Amaç, “her şeye aynı oranı basmak” yerine menü mühendisliğiyle zararı dağıtmaktır. Dijital menü paneli bu notları ürün satırlarıyla eşleştirmeyi kolaylaştırır; hangi kalemde son güncelleme yapıldığı görülebilir.
 
-## Tek bakışta: kağıt ve dijital güncelleme
+## Tek bakışta: kâğıt ve dijital güncelleme
 
-| Konu | Kağıt menü | Dijital menü (iyi uygulandığında) |
+| Konu | Kâğıt menü | Dijital menü (iyi uygulandığında) |
 | --- | --- | --- |
 | Süre | Baskı ve dağıtım günleri | Dakikalar içinde yayın |
 | Tutarlılık | Şube ve kanal farkları riski | Tek kaynak, şube ayrımı mümkün |

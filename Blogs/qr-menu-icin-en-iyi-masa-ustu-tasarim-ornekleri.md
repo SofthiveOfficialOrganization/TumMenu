@@ -23,11 +23,11 @@ Hedef net kalmalı: uygulama indirmeden telefon kamerasıyla menü açılsın. �
 
 **Metal veya ahşap küçük çerçeve:** Uzun ömürlü; yapışkanlı tek kullanımlık etikete göre daha az deforme olur. Kahve zinciri veya yoğun dönüşlü pastane masalarında sık tercih edilir.
 
-**Peçete altlığı baskısı:** Tek kullanımlık hijyen avantajı verir; baskı kalitesi ve QR boyutu kritiktir. Çok ince kağıtta kod bulanık çıkabilir.
+**Peçete altlığı baskısı:** Tek kullanımlık hijyen avantajı verir; baskı kalitesi ve QR boyutu kritiktir. Çok ince kâğıtta kod bulanık çıkabilir.
 
 **Minimal yuvarlak etiket (coaster üstü veya kenar):** Dar masalarda işe yarar; fakat sürekli ıslanan yüzeylerde laminasyon şart.
 
-Dijital menüyü sadece kağıt menünün kaskatı gibi düşünmemek gerekir. Kampanya, stok ve fiyat değiştikçe masa üstü materyalin “ne anlattığı” da net kalmalıdır. Boş kategori, eski fiyat, stokta olmayan ürün veya yanlış görsel küçük ayrıntı gibi durur; güven yine sarsılır.
+Dijital menüyü sadece kâğıt menünün kaskatı gibi düşünmemek gerekir. Kampanya, stok ve fiyat değiştikçe masa üstü materyalin “ne anlattığı” da net kalmalıdır. Boş kategori, eski fiyat, stokta olmayan ürün veya yanlış görsel küçük ayrıntı gibi durur; güven yine sarsılır.
 
 ## Türkiye’den işletme örnekleri
 
@@ -92,7 +92,7 @@ En iyi masa üstü QR tasarımı, işletmenin servis hızına ve masa düzenine 
 
 İlk karar masa boyutudur. Küçük kafe masalarında büyük üçgen tent card alanı daraltabilir. Bu tip yerlerde ince akrilik stand veya küçük metal tutucu daha iyi çalışır. Geniş restoran masalarında ise iki yüzlü kart, masanın farklı tarafından oturan müşterilerin QR kodu görmesini kolaylaştırır.
 
-İkinci karar temizliktir. Dönerci, kebapçı, pideci veya fast food işletmesinde masa üstü materyal yağ, sos ve sıcak tepsiyle temas edebilir. Bu işletmelerde silinebilir yüzey, laminasyon veya değiştirilebilir etiket önemlidir. İnce kağıt tasarım birkaç servis sonunda yıpranır.
+İkinci karar temizliktir. Dönerci, kebapçı, pideci veya fast food işletmesinde masa üstü materyal yağ, sos ve sıcak tepsiyle temas edebilir. Bu işletmelerde silinebilir yüzey, laminasyon veya değiştirilebilir etiket önemlidir. İnce kâğıt tasarım birkaç servis sonunda yıpranır.
 
 Üçüncü karar marka görünürlüğüdür. QR kod çok küçük kalmamalı, fakat tüm yüzeyi de kaplamamalıdır. İşletme adı, kısa yönlendirme cümlesi ve QR kod birlikte görünmelidir. “Kameranı aç, menüyü gör” gibi kısa bir ifade çoğu müşteriye yeter.
 

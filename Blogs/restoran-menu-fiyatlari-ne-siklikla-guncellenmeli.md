@@ -43,7 +43,7 @@ Ankara’da bir burgercide patates ve ambalaj maliyeti sık yükseldiği için y
 
 Antalya’da sahil hattında bir işletmede turistik sezonda içecek ve kokteyl grubu haftalık kontrole alınmış; sezon dışı aylık ritme dönülüyor. Bursa’da bir dönercide lavaş ve et birlikte hareket ettiği için ana ürün fiyatı daha sık, içecek fiyatı daha seyrek güncelleniyor.
 
-## Kağıt, QR ve paket: yayın aynı gün mü olmalı?
+## Kâğıt, QR ve paket: yayın aynı gün mü olmalı?
 
 QR menü ve dijital panel kullanıyorsanız güncelleme tek tıkla yayına gidebilir; fakat garson bilgisi, kasa ekranı ve basılı materyal geride kalırsa güven kırılır. Pratik kural şudur: Ekranda görünen rakam ile kasanın konuştuğu rakam aynı gün içinde eşleşmelidir. Basılı menüyü tamamen kaldırmıyorsanız, basılıda “fiyatlar güncellenmiştir, QR’dan bakınız” gibi net bir yönlendirme düşünün.
 

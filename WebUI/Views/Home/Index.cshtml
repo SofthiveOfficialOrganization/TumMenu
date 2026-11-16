@@ -1,8 +1,8 @@
 ﻿@using Application.Stores.DTOs
 @using Application.Stores.Queries
 @{
-    ViewData["Title"] = "QR Menü ve Dijital Restoran Menüsü";
-    ViewData["Description"] = "QR menü ve dijital restoran menüsü ile yakınındaki işletmeleri keşfet; ücretsiz QR menü oluştur, fiyatları gitmeden gör, online menüyü anında güncelle.";
+    ViewData["Title"] = "Restoran Menülerini Keşfet ve QR Menü Oluştur";
+    ViewData["Description"] = "Yakındaki restoranların menü ve fiyatlarını gitmeden inceleyin. İşletmeniz için ücretsiz QR menü oluşturun, ürün ve fiyatları tek panelden güncelleyin.";
     var homepageStores = ViewBag.HomepageStores as HomepageStoresDTO;
 }
 
@@ -84,7 +84,7 @@
             </h1>
 
             <p class="hero__lead">
-                Yakınındaki restoranların menülerini incele, fiyatları karşılaştır ve kararını hızlı ver.
+                Yakındaki restoranları keşfet; menülere göz at, fiyatları karşılaştır ve gitmeden önce kararını ver.
             </p>
 
             <div class="hero-toggle" aria-label="Müşteri / İşletme görünümü">
@@ -475,7 +475,7 @@
             <article class="home-guide-card">
                 <span class="home-guide-card__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-check")"></use></svg></span>
                 <h3>Ücretsiz karar araçları</h3>
-                <p>QR menüye hazır olup olmadığınızı test edin ve kağıt menü baskı maliyetinizi hesaplayın.</p>
+                <p>QR menüye hazır olup olmadığınızı test edin ve kâğıt menü baskı maliyetinizi hesaplayın.</p>
                 <div class="home-guide-card__links">
                     <a href="/qr-menu-uygunluk-testi">Uygunluk testi</a>
                     <a href="/menu-baski-maliyeti-hesaplayici">Maliyet hesaplayıcı</a>
@@ -509,14 +509,14 @@
                     <span class="home-purpose__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-store")"></use></svg></span>
                     <div>
                         <h3>İşletmeler için</h3>
-                        <p>Kağıt menü baskısı, eski fiyatlar ve stokta olmayan ürünlerin görünmesi gibi sorunlar azalır. Menü değişiklikleri yönetim panelinden güncellenir.</p>
+                        <p>Kâğıt menü baskısı, eski fiyatlar ve stokta olmayan ürünlerin görünmesi gibi sorunlar azalır. Menü değişiklikleri yönetim panelinden güncellenir.</p>
                     </div>
                 </article>
                 <article class="home-purpose__item">
                     <span class="home-purpose__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-search")"></use></svg></span>
                     <div>
-                        <h3>Google için anlaşılır yapı</h3>
-                        <p>Açıklayıcı sayfalar, yasal bilgiler, fiyatlandırma, SSS ve blog içerikleri sitenin yalnızca bir araç değil, restoran teknolojileri hakkında kaynak olduğunu gösterir.</p>
+                        <h3>Menü bilgileri açık ve güncel</h3>
+                        <p>Ürün, fiyat ve işletme bilgileri aynı sayfada sunulur. Müşteriler gitmeden menüyü inceler; işletmeler değişiklikleri yönetim panelinden güncel tutar.</p>
                     </div>
                 </article>
             </div>

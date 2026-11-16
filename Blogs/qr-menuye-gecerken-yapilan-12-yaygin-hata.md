@@ -48,7 +48,7 @@ Masada, vitrinde, kasa önünde, paket servis poşetinde ve sosyal medya profili
 
 Ürün kartında kısa açıklama, porsiyon ve hazırlık süresi varsa yazın. Vegan veya vejetaryen etiketi kullanıyorsanız mutfakla aynı dili konuştuğunuzdan emin olun. Stokta olmayanı pasife alma alışkanlığı, özellikle akşam servisinde “vardı sandım” anlarını azaltır.
 
-Çok şubeli işletmede haftalık 15 dakalık bir “menü turu” ritüeli işe yarar: kampanya bitiş tarihi, şube özel ürünü, yeni görsel, fiyat değişimi. Dijital menü panelinde bu işler tek ekranda toplanabildiğinde kağıt kovalamak yerine düzeltme yapılır; bu tür günlük işler TümMenü gibi bir dijital menü panelinde genelde daha kolay takip edilir.
+Çok şubeli işletmede haftalık 15 dakalık bir “menü turu” ritüeli işe yarar: kampanya bitiş tarihi, şube özel ürünü, yeni görsel, fiyat değişimi. Dijital menü panelinde bu işler tek ekranda toplanabildiğinde kâğıt kovalamak yerine düzeltme yapılır; bu tür günlük işler TümMenü gibi bir dijital menü panelinde genelde daha kolay takip edilir.
 
 Bazı ekipler için “kaynak merkezi”nde özet rehberler, QR menü uygunluk testi, baskı maliyeti hesaplayıcı veya kurulum kontrol listesi gibi araçlar da işe yarar; asıl mesele araç değil, güncelleme disiplinidir.
 

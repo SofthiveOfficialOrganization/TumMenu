@@ -109,7 +109,7 @@ Bu metni masa, vitrin ve paket kartında aynı tonda tutmak da alışkanlık olu
 
 QR kodu camın altına yapıştırıp yansımadan şikâyet etmek yaygındır. Cam yüzeyde kod bazen okunmaz; mat tutucu veya masa üstü kart daha sağlıklıdır.
 
-“Her şey telefonda” deyip kağıt menüyü tamamen kaldırmak, yaşlı misafir veya telefonu olmayan gruplarda gerilim çıkarır. İkisini birlikte sunup dijitali öne çıkarmak daha dengelidir.
+“Her şey telefonda” deyip kâğıt menüyü tamamen kaldırmak, yaşlı misafir veya telefonu olmayan gruplarda gerilim çıkarır. İkisini birlikte sunup dijitali öne çıkarmak daha dengelidir.
 
 Menü linkini değiştirdiğinizde eski QR’leri toplamayı unutmak, masada ölü link bırakır. Bu da “QR işe yaramıyor” algısını kalıcılaştırır.
 

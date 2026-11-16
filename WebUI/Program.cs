@@ -178,6 +178,7 @@ app.Use(async (context, next) =>
 	{
 		var headers = context.Response.Headers;
 
+		headers.Remove("X-Powered-By");
 		headers.TryAdd("X-Content-Type-Options", "nosniff");
 		headers.TryAdd("Referrer-Policy", "strict-origin-when-cross-origin");
 		headers.TryAdd("Permissions-Policy", "camera=(), microphone=(), payment=(), usb=(), geolocation=(self)");

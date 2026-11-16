@@ -37,7 +37,7 @@ Vardiya başında iki dakikalık prova, yeni gelen personele büyük rahatlık v
 
 **İş yemeği / hızlı servis:** “Menü hazır, siparişi not alıyorum” yaklaşımı iyi çalışır; QR açıldıktan sonra garson ürün adını tekrar ettirerek hata riskini düşürür.
 
-Dijital menüyü kağıt menünün fotokopisi gibi değil, canlı bilgi kaynağı gibi anlatmak faydalıdır. Boş kategori, eski fiyat, stokta olmayan ürün veya yanlış görsel müşteri güvenini azaltır; garson “menüde gördüğünüz gibi” dediğinde içerik gerçekten güncel olmalıdır.
+Dijital menüyü kâğıt menünün fotokopisi gibi değil, canlı bilgi kaynağı gibi anlatmak faydalıdır. Boş kategori, eski fiyat, stokta olmayan ürün veya yanlış görsel müşteri güvenini azaltır; garson “menüde gördüğünüz gibi” dediğinde içerik gerçekten güncel olmalıdır.
 
 ## Türkiye’den işletme örnekleri
 
@@ -96,7 +96,7 @@ TümMenü gibi bir panelde fiyat ve ürünü güncel tutmak, garsonun “menüde
 - [ ] Yaşlı ve yabancı misafir için kısa yedek plan var
 - [ ] Kasada veya tezgahta ikinci bir görünür kod gerekiyorsa yerinde
 - [ ] Kampanya ve şube farkı varsa personel notu güncel
-- [ ] Son baskıdaki kağıt özet ile dijital fiyat çelişmiyor
+- [ ] Son baskıdaki kâğıt özet ile dijital fiyat çelişmiyor
 
 Garsonun anlatımı kısa ve net olduğunda QR menü “engel” değil, sıradan bir araç gibi durur. İyi eğitim, tek bir doğru cümleyi tekrar ettirmekten geçer; kötü deneyim ise çoğu zaman teknikten çok ton ve güncellikten kaynaklanır.
 
@@ -108,7 +108,7 @@ QR menüyü müşteriye anlatmak için uzun eğitim şart değildir. Çoğu işl
 
 İkinci cümle yardım teklifidir. “İsterseniz yardımcı olayım” demek, özellikle yaşlı misafir veya yabancı müşteri için rahatlatıcıdır. Personel QR kodu müşterinin telefonu yerine kendi telefonuyla göstermeye çalışmamalı; önce izin istemelidir. Küçük bir nezaket, teknolojik direnci azaltır.
 
-Üçüncü cümle güncellik bilgisidir. “Güncel fiyatlar ve stok bilgisi QR menüdedir” ifadesi kağıt özet veya sosyal medya görseliyle çelişki yaşanmasını engeller. Fiyat değişimi dönemlerinde bu cümle özellikle önemlidir.
+Üçüncü cümle güncellik bilgisidir. “Güncel fiyatlar ve stok bilgisi QR menüdedir” ifadesi kâğıt özet veya sosyal medya görseliyle çelişki yaşanmasını engeller. Fiyat değişimi dönemlerinde bu cümle özellikle önemlidir.
 
 Brifingde personelin bilmesi gereken ikinci konu yedek plandır. Telefonu olmayan müşteri için ne yapılacak? İnternet çekmeyen masada hangi çözüm kullanılacak? QR kod okunmazsa kasa önündeki yedek kod nerede? Bu soruların cevabı net değilse personel masada panikler.
 

@@ -414,11 +414,11 @@ public class HomeController(IMediator mediator, IEmailSender emailSender) : Cont
             staticPages.Add(($"/restoranlar/{city.Slug}", "daily", "0.85"));
         }
 
+        // Static pages have no reliable per-page modification timestamp, so omit lastmod for them.
         foreach (var page in staticPages)
         {
             urlset.Add(new XElement(XName.Get("url", "http://www.sitemaps.org/schemas/sitemap/0.9"),
                 new XElement(XName.Get("loc", "http://www.sitemaps.org/schemas/sitemap/0.9"), $"{baseUrl}{page.Url}"),
-                new XElement(XName.Get("lastmod", "http://www.sitemaps.org/schemas/sitemap/0.9"), DateTime.UtcNow.ToString("yyyy-MM-dd")),
                 new XElement(XName.Get("changefreq", "http://www.sitemaps.org/schemas/sitemap/0.9"), page.ChangeFreq),
                 new XElement(XName.Get("priority", "http://www.sitemaps.org/schemas/sitemap/0.9"), page.Priority)
             ));
@@ -429,16 +429,29 @@ public class HomeController(IMediator mediator, IEmailSender emailSender) : Cont
 
         foreach (var item in dynamicData.Items)
         {
-            string url = item.Type switch
+            var urls = item.Type switch
             {
-                Application.Sitemaps.Queries.SitemapItemType.Store => $"/{item.CompanySlug}/{item.StoreSlug}",
-                Application.Sitemaps.Queries.SitemapItemType.Category => $"/{item.CompanySlug}/{item.StoreSlug}/{item.CategorySlug}",
-                Application.Sitemaps.Queries.SitemapItemType.Product => $"/{item.CompanySlug}/{item.StoreSlug}/{item.CategorySlug}/{item.ProductSlug}",
-                Application.Sitemaps.Queries.SitemapItemType.BlogPost => $"/blog/{item.BlogSlug}",
-                _ => string.Empty
+                Application.Sitemaps.Queries.SitemapItemType.Store => new[]
+                {
+                    $"/{item.CompanySlug}/{item.StoreSlug}",
+                    $"/{item.CompanySlug}/{item.StoreSlug}/magaza"
+                },
+                Application.Sitemaps.Queries.SitemapItemType.Category => new[]
+                {
+                    $"/{item.CompanySlug}/{item.StoreSlug}/{item.CategorySlug}"
+                },
+                Application.Sitemaps.Queries.SitemapItemType.Product => new[]
+                {
+                    $"/{item.CompanySlug}/{item.StoreSlug}/{item.CategorySlug}/{item.ProductSlug}"
+                },
+                Application.Sitemaps.Queries.SitemapItemType.BlogPost => new[]
+                {
+                    $"/blog/{item.BlogSlug}"
+                },
+                _ => Array.Empty<string>()
             };
 
-            if (string.IsNullOrEmpty(url)) continue;
+            if (urls.Length == 0) continue;
 
             string priority = item.Type switch
             {
@@ -456,12 +469,15 @@ public class HomeController(IMediator mediator, IEmailSender emailSender) : Cont
                 _ => "weekly"
             };
 
-            urlset.Add(new XElement(XName.Get("url", "http://www.sitemaps.org/schemas/sitemap/0.9"),
-                new XElement(XName.Get("loc", "http://www.sitemaps.org/schemas/sitemap/0.9"), $"{baseUrl}{url}"),
-                new XElement(XName.Get("lastmod", "http://www.sitemaps.org/schemas/sitemap/0.9"), item.LastModified.ToString("yyyy-MM-dd")),
-                new XElement(XName.Get("changefreq", "http://www.sitemaps.org/schemas/sitemap/0.9"), changefreq),
-                new XElement(XName.Get("priority", "http://www.sitemaps.org/schemas/sitemap/0.9"), priority)
-            ));
+            foreach (var url in urls)
+            {
+                urlset.Add(new XElement(XName.Get("url", "http://www.sitemaps.org/schemas/sitemap/0.9"),
+                    new XElement(XName.Get("loc", "http://www.sitemaps.org/schemas/sitemap/0.9"), $"{baseUrl}{url}"),
+                    new XElement(XName.Get("lastmod", "http://www.sitemaps.org/schemas/sitemap/0.9"), item.LastModified.ToString("yyyy-MM-dd")),
+                    new XElement(XName.Get("changefreq", "http://www.sitemaps.org/schemas/sitemap/0.9"), changefreq),
+                    new XElement(XName.Get("priority", "http://www.sitemaps.org/schemas/sitemap/0.9"), priority)
+                ));
+            }
         }
 
         var sitemap = new XDocument(

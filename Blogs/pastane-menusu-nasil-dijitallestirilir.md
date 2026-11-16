@@ -11,7 +11,7 @@ language: "tr-TR"
 
 # Pastane Menüsü Nasıl Dijitalleştirilir?
 
-Pastane menüsü, sabah poğaça–börek hızından öğleden sonra pasta dilimine, akşam çikolata hediyeliğine kadar aynı gün içinde birkaç farklı beklentiyi taşır. Kağıt vitrin kartı yetiştirirken telefondaki menü geride kalırsa, müşteri vitrinde gördüğü ile ekranda gördüğünü eşleştiremez. Dijitalleştirme işi yalnızca listeyi ekrana atmak değil; ürünün hangi raftan, hangi tezgâhtan ve hangi fiyat bandından geldiğini netleştirmektir.
+Pastane menüsü, sabah poğaça–börek hızından öğleden sonra pasta dilimine, akşam çikolata hediyeliğine kadar aynı gün içinde birkaç farklı beklentiyi taşır. Kâğıt vitrin kartı yetiştirirken telefondaki menü geride kalırsa, müşteri vitrinde gördüğü ile ekranda gördüğünü eşleştiremez. Dijitalleştirme işi yalnızca listeyi ekrana atmak değil; ürünün hangi raftan, hangi tezgâhtan ve hangi fiyat bandından geldiğini netleştirmektir.
 
 İlk adım, tezgâh ve mutfak dilini menü diline çevirmektir. Kasada “şu an vitrinde var” denen ürün ile panelde görünen ürün aynı isimle durmalıdır. Aksi halde personel, müşteriye üç farklı isimle anlatmaya başlar.
 

@@ -118,7 +118,7 @@ public static class EditorialBlogPostSeedData
                 "alerjen-bilgisi,dijital-menu,restoran,guven",
                 new DateTime(2026, 4, 14),
                 "Alerjen ve içerik bilgisi bazı müşteriler için tercih kolaylığı değil, doğrudan güvenlik meselesidir. Ürünün içinde süt ürünü, gluten, yumurta, kuruyemiş veya deniz ürünü olup olmadığını bilmek, müşterinin sipariş verip vermeyeceğini belirleyebilir. Bu nedenle dijital menüde içerik açıklaması yalnızca “güzel görünmek” için değil, doğru karar vermeyi sağlamak için yazılmalıdır.",
-                "Dijital menünün avantajı, kağıt menüye göre daha fazla açıklama alanı sunmasıdır. Ancak bu alan uzun ve karmaşık paragraflarla doldurulmamalı; net, kısa ve güvenilir bilgi verilmelidir.",
+                "Dijital menünün avantajı, kâğıt menüye göre daha fazla açıklama alanı sunmasıdır. Ancak bu alan uzun ve karmaşık paragraflarla doldurulmamalı; net, kısa ve güvenilir bilgi verilmelidir.",
                 new[]
                 {
                     MakeSection("Ürün açıklamasını müşteri sorusuna göre yazın", new[]
@@ -299,7 +299,7 @@ public static class EditorialBlogPostSeedData
                 {
                     MakeSection("QR menü temel dijital altyapıya dönüşüyor", new[]
                     {
-                        "QR menü artık yalnızca kağıt menünün alternatifi olarak görülmemeli. Müşteri menüye masada, vitrinde, sosyal medyada veya arama sonucunda ulaşabilir. Bu nedenle dijital menü, restoranın güncel içerik merkezi gibi çalışmalıdır."
+                        "QR menü artık yalnızca kâğıt menünün alternatifi olarak görülmemeli. Müşteri menüye masada, vitrinde, sosyal medyada veya arama sonucunda ulaşabilir. Bu nedenle dijital menü, restoranın güncel içerik merkezi gibi çalışmalıdır."
                     }),
                     MakeSection("Veriyle karar verme artıyor", new[]
                     {
@@ -340,7 +340,7 @@ public static class EditorialBlogPostSeedData
                 {
                     MakeSection("Günlük ürünleri yönetmek kolaylaşır", new[]
                     {
-                        "Kafelerde günlük tatlılar, sezonluk içecekler ve sınırlı stoklu ürünler sık değişebilir. Kağıt menüde bu değişiklikler müşteriye geç yansır. QR menüde ürün pasif yapılabilir, yeni ürün eklenebilir veya açıklama güncellenebilir.",
+                        "Kafelerde günlük tatlılar, sezonluk içecekler ve sınırlı stoklu ürünler sık değişebilir. Kâğıt menüde bu değişiklikler müşteriye geç yansır. QR menüde ürün pasif yapılabilir, yeni ürün eklenebilir veya açıklama güncellenebilir.",
                         "Örneğin “Bugünün tatlıları” adında ayrı bir kategori açıp stok bittikçe ürünleri gizlemek, müşteriye daha doğru bilgi verir."
                     }),
                     MakeSection("Sosyal medya ile birlikte çalışır", new[]
@@ -444,7 +444,7 @@ public static class EditorialBlogPostSeedData
                 {
                     "Menüde kaç kategori olmalı?|Kesin sayı yoktur; müşterinin hızlı tarayabileceği sade yapı tercih edilmelidir.",
                     "Her ürüne açıklama yazmak gerekir mi?|Özellikle içeriği anlaşılmayan, özel soslu veya alerjen riski olan ürünlerde açıklama önemlidir.",
-                    "Dijital menü tasarımı kağıt menüden farklı mı?|Evet. Mobil ekran, kaydırma davranışı ve dokunma alanları ayrıca düşünülmelidir."
+                    "Dijital menü tasarımı kâğıt menüden farklı mı?|Evet. Mobil ekran, kaydırma davranışı ve dokunma alanları ayrıca düşünülmelidir."
                 },
                 "Menü tasarımında amaç müşteriyi etkilemek kadar ona karar kolaylığı sağlamaktır. Sade, güncel ve açıklayıcı menüler hem daha profesyonel görünür hem de sipariş sürecini rahatlatır."),
 
@@ -568,45 +568,45 @@ public static class EditorialBlogPostSeedData
                 "İyi kurulan QR menü müşteriye yalnızca liste değil, güvenilir bir karar alanı sunar. Kurulumdan sonra düzenli bakım yapmak, menünün değerini korur."),
 
             new Article(
-                "QR Menü ile Kağıt Menü Karşılaştırması",
+                "QR Menü ile Kâğıt Menü Karşılaştırması",
                 "qr-menu-ile-kagit-menu-karsilastirmasi",
-                "QR menü ve kağıt menüyü maliyet, güncelleme, hijyen, müşteri alışkanlığı, erişilebilirlik ve marka algısı açısından karşılaştırın.",
+                "QR menü ve kâğıt menüyü maliyet, güncelleme, hijyen, müşteri alışkanlığı, erişilebilirlik ve marka algısı açısından karşılaştırın.",
                 "qr-menu,kagit-menu,dijital-menu,restoran",
                 new DateTime(2026, 4, 3),
-                "QR menü ve kağıt menü aynı amaca hizmet eder: müşteriye ürün ve fiyat bilgisini sunmak. Ancak işletmeye ve müşteriye yaşattıkları süreç oldukça farklıdır. Doğru tercih her restoran için aynı olmayabilir. Bazı işletmeler tamamen dijitale geçebilir, bazıları ise hibrit kullanımda daha iyi sonuç alır.",
+                "QR menü ve kâğıt menü aynı amaca hizmet eder: müşteriye ürün ve fiyat bilgisini sunmak. Ancak işletmeye ve müşteriye yaşattıkları süreç oldukça farklıdır. Doğru tercih her restoran için aynı olmayabilir. Bazı işletmeler tamamen dijitale geçebilir, bazıları ise hibrit kullanımda daha iyi sonuç alır.",
                 "Önemli olan, menünün güncel, okunabilir ve müşterinin kararını kolaylaştıran bir yapıda olmasıdır.",
                 new[]
                 {
                     MakeSection("Maliyet ve güncelleme", new[]
                     {
-                        "Kağıt menüde tasarım, baskı, yıpranma ve yeniden basım maliyeti vardır. Ürün veya fiyat değiştiğinde bu süreç tekrar eder. QR menüde karekod sabit kalır; menü içeriği panelden güncellenir.",
+                        "Kâğıt menüde tasarım, baskı, yıpranma ve yeniden basım maliyeti vardır. Ürün veya fiyat değiştiğinde bu süreç tekrar eder. QR menüde karekod sabit kalır; menü içeriği panelden güncellenir.",
                         "Sık fiyat değiştiren, sezonluk ürün sunan veya kampanya yapan işletmeler için dijital menünün esnekliği daha belirgin hale gelir."
                     }),
                     MakeSection("Müşteri alışkanlığı", new[]
                     {
-                        "Kağıt menü bazı müşteriler için daha tanıdıktır. Özellikle teknolojiye uzak misafirlerde fiziksel menü rahatlatıcı olabilir. QR menü ise fotoğraf, açıklama, alerjen bilgisi, dil desteği ve ürün sıralama gibi avantajlar sunar.",
+                        "Kâğıt menü bazı müşteriler için daha tanıdıktır. Özellikle teknolojiye uzak misafirlerde fiziksel menü rahatlatıcı olabilir. QR menü ise fotoğraf, açıklama, alerjen bilgisi, dil desteği ve ürün sıralama gibi avantajlar sunar.",
                         "Bu nedenle hedef kitle gözlemlenmelidir. Tam dijital model her işletme için zorunlu değildir; hibrit model çoğu işletme için iyi başlangıç olabilir."
                     }),
                     MakeSection("Hijyen ve dayanıklılık", new[]
                     {
-                        "Kağıt menüler el değiştirir, yıpranır, lekelenir ve düzenli temizlik ister. QR menüde temas edilen fiziksel unsur yalnızca küçük kod alanıdır. Kod yıpranırsa yeniden basılması kolaydır."
+                        "Kâğıt menüler el değiştirir, yıpranır, lekelenir ve düzenli temizlik ister. QR menüde temas edilen fiziksel unsur yalnızca küçük kod alanıdır. Kod yıpranırsa yeniden basılması kolaydır."
                     }),
                     MakeSection("Marka algısı", new[]
                     {
-                        "Eski, üzeri çizilmiş veya yıpranmış kağıt menü marka algısını zayıflatabilir. Güncel, mobil uyumlu ve açıklamalı dijital menü ise işletmenin daha düzenli görünmesini sağlar. Ancak dijital menü boş veya eksikse bu da olumsuz etki yaratır."
+                        "Eski, üzeri çizilmiş veya yıpranmış kâğıt menü marka algısını zayıflatabilir. Güncel, mobil uyumlu ve açıklamalı dijital menü ise işletmenin daha düzenli görünmesini sağlar. Ancak dijital menü boş veya eksikse bu da olumsuz etki yaratır."
                     }),
                     MakeSection("Hangi durumda hangisi mantıklı?", new[]
                     {
-                        "Menü çok sık değişmiyorsa ve müşteri kitlesi fiziksel menüye alışkınsa kağıt menü destekleyici olabilir. Fiyatlar sık değişiyor, fotoğraflar önemli, şube sayısı artıyor veya sosyal medyada menü paylaşmak istiyorsanız QR menü daha esnek çözümdür."
+                        "Menü çok sık değişmiyorsa ve müşteri kitlesi fiziksel menüye alışkınsa kâğıt menü destekleyici olabilir. Fiyatlar sık değişiyor, fotoğraflar önemli, şube sayısı artıyor veya sosyal medyada menü paylaşmak istiyorsanız QR menü daha esnek çözümdür."
                     })
                 },
                 new[]
                 {
-                    "QR menü kağıt menüyü tamamen bitirir mi?|Hayır. Bazı işletmeler hedef kitlesine göre hibrit kullanım seçebilir.",
+                    "QR menü kâğıt menüyü tamamen bitirir mi?|Hayır. Bazı işletmeler hedef kitlesine göre hibrit kullanım seçebilir.",
                     "QR menünün dezavantajı var mı?|Telefon veya internet kullanmak istemeyen müşteriler için destekleyici fiziksel alternatif gerekebilir.",
-                    "Kağıt menüde en büyük risk nedir?|Eski fiyat, eksik ürün ve yıpranmış görünüm güven kaybı yaratabilir."
+                    "Kâğıt menüde en büyük risk nedir?|Eski fiyat, eksik ürün ve yıpranmış görünüm güven kaybı yaratabilir."
                 },
-                "QR menü ve kağıt menü arasında seçim yaparken yalnızca maliyete değil, güncelleme sıklığına, müşteri kitlesine, hijyen beklentisine ve marka algısına bakmak gerekir."),
+                "QR menü ve kâğıt menü arasında seçim yaparken yalnızca maliyete değil, güncelleme sıklığına, müşteri kitlesine, hijyen beklentisine ve marka algısına bakmak gerekir."),
 
             new Article(
                 "Restoranlar Neden Dijital Menüye Geçmeli?",
@@ -614,7 +614,7 @@ public static class EditorialBlogPostSeedData
                 "Dijital menünün restoranlarda güncel fiyat, personel yükü, marka algısı, sosyal medya ve müşteri deneyimi açısından neden önemli olduğunu öğrenin.",
                 "dijital-menu,restoran,qr-menu,isletmecilik",
                 new DateTime(2026, 4, 2),
-                "Dijital menü, restoranların menü bilgisini daha hızlı, daha güncel ve daha açıklayıcı şekilde sunmasına yardımcı olur. Restoran işletmeciliğinde fiyatlar, stok durumu, kampanyalar ve müşteri beklentileri hızla değişir. Kağıt menü bu değişime çoğu zaman yavaş cevap verir.",
+                "Dijital menü, restoranların menü bilgisini daha hızlı, daha güncel ve daha açıklayıcı şekilde sunmasına yardımcı olur. Restoran işletmeciliğinde fiyatlar, stok durumu, kampanyalar ve müşteri beklentileri hızla değişir. Kâğıt menü bu değişime çoğu zaman yavaş cevap verir.",
                 "Dijital menüye geçmek teknoloji gösterisi değil, operasyonu sadeleştirme kararıdır.",
                 new[]
                 {
@@ -642,7 +642,7 @@ public static class EditorialBlogPostSeedData
                 new[]
                 {
                     "Dijital menü küçük kafeler için de uygun mu?|Evet. Az ürünlü işletmelerde bile güncel fiyat ve net görsel sunum avantaj sağlar.",
-                    "Kağıt menü tamamen kaldırılmalı mı?|Hedef kitleye göre hibrit kullanım tercih edilebilir.",
+                    "Kâğıt menü tamamen kaldırılmalı mı?|Hedef kitleye göre hibrit kullanım tercih edilebilir.",
                     "Dijital menü satışları artırır mı?|Tek başına garanti vermez; fakat doğru fotoğraf, açıklama ve öneriler karar sürecini kolaylaştırır."
                 },
                 "Dijital menünün değeri, içerik kalitesi ve düzenli güncelleme ile ortaya çıkar. Doğru kurulduğunda hem müşteri kararını kolaylaştırır hem de işletmenin günlük yönetimini sadeleştirir."),
@@ -654,7 +654,7 @@ public static class EditorialBlogPostSeedData
                 "qr-menu,dijital-menu,restoran,rehber",
                 new DateTime(2026, 4, 1),
                 "QR menü, restorandaki masa, vitrin, kasa önü veya sosyal medya bağlantısı üzerinden erişilen dijital menüdür. Müşteri telefon kamerasıyla QR kodu okutur ve menü tarayıcıda açılır. Uygulama indirmeye, hesap oluşturmaya veya şifre girmeye gerek yoktur.",
-                "Birçok işletme QR menüye kağıt baskı maliyetini azaltmak için geçer. Ancak doğru kurulduğunda fayda yalnızca baskı tasarrufu değildir. Menü daha güncel kalır, müşteri ürünü daha net görür, personel tekrarlanan sorulara daha az zaman ayırır.",
+                "Birçok işletme QR menüye kâğıt baskı maliyetini azaltmak için geçer. Ancak doğru kurulduğunda fayda yalnızca baskı tasarrufu değildir. Menü daha güncel kalır, müşteri ürünü daha net görür, personel tekrarlanan sorulara daha az zaman ayırır.",
                 new[]
                 {
                     MakeSection("QR menü neyi değiştirir?", new[]
@@ -812,7 +812,7 @@ public static class EditorialBlogPostSeedData
                 "/blog/dijital-menude-alerjen-ve-icerik-bilgisi",
                 "Alerjen rehberini oku"),
             var value when value.Contains("fiyat") || value.Contains("maliyet") => new ArticleCta(
-                "Kağıt menü maliyetinizi karşılaştırın",
+                "Kâğıt menü maliyetinizi karşılaştırın",
                 "Baskı, tasarım ve yeniden basım döngüsünü yıllık olarak hesaplayıp dijital menü geçişini daha somut değerlendirin.",
                 "/menu-baski-maliyeti-hesaplayici",
                 "Maliyet hesaplayıcıyı aç"),

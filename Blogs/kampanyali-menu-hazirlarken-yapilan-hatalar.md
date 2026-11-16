@@ -13,7 +13,7 @@ language: "tr-TR"
 
 Kampanya çıkarmak kolay görünür: Birkaç ürünü indir, masaya “fırsat” yaz, sosyalde paylaş. Yoğun saatte ise küçük bir tutarsızlık bile kasada tartışmaya, mutfakta geri sayıma ve masada hayal kırıklığına döner. Sorun genelde indirim oranından çok; sürenin net olmaması, ekrandaki fiyatın kasayla örtüşmemesi ve kampanyada kalan ama rafta bitmiş ürünlerdir.
 
-Bu yazı, kampanyalı menüyü hem kağıtta hem dijitalde tutarlı tutmak isteyen işletme sahipleri için pratik bir kontrol listesi gibi okunabilir. Amaç, misafiri şaşırtmadan kampanyayı sürdürülebilir kılmaktır.
+Bu yazı, kampanyalı menüyü hem kâğıtta hem dijitalde tutarlı tutmak isteyen işletme sahipleri için pratik bir kontrol listesi gibi okunabilir. Amaç, misafiri şaşırtmadan kampanyayı sürdürülebilir kılmaktır.
 
 ## Kampanya neden “patlar”?
 

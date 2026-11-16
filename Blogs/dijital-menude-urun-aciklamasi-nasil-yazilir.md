@@ -17,7 +17,7 @@ Amaç şov yapmak değil, doğru beklenti kurmaktır. Bir satır bile, yanlış 
 
 ## Açıklama ne işe yarar?
 
-Dijital menüde açıklama; tat, porsiyon, sıcaklık, servis şekli ve dikkat edilmesi gereken içerikler hakkında ilk bilgi kaynağıdır. Kağıt menüde küçük puntoyla sıkıştırılan notlar, ekranda daha rahat okunur; bu yüzden “tek cümlede netlik” kuralı öne çıkar.
+Dijital menüde açıklama; tat, porsiyon, sıcaklık, servis şekli ve dikkat edilmesi gereken içerikler hakkında ilk bilgi kaynağıdır. Kâğıt menüde küçük puntoyla sıkıştırılan notlar, ekranda daha rahat okunur; bu yüzden “tek cümlede netlik” kuralı öne çıkar.
 
 Misafir aynı kategoride iki ürün arasında kaldığında, farkı anlatan açıklama seçimi hızlandırır. Mutfak tarafında ise standart bir metin, yeni çalışanın ürünü aynı dille anlatmasına yardım eder.
 
@@ -146,4 +146,4 @@ Alerjen konusunda kesin garanti vermek yerine, mutfak sürecine uygun temkinli d
 - [ ] Metin, fotoğraf ve fiyat birbirini tutturuyor mu?
 - [ ] Yoğun saatte garsonun tekrarlayacağı soruyu bir cümleyle kapatıyor mu?
 
-İyi yazılmış açıklamalar, menüyü vitrin gibi çalıştırır; güncel tutmak ise kağıt menünün aksine birkaç dakikalık iş olabilir. Bu tür içerik ve şube düzenini tek yerden yönetmek, TümMenü gibi bir dijital menü panelinde ekipler için daha az dağınıklık demektir.
+İyi yazılmış açıklamalar, menüyü vitrin gibi çalıştırır; güncel tutmak ise kâğıt menünün aksine birkaç dakikalık iş olabilir. Bu tür içerik ve şube düzenini tek yerden yönetmek, TümMenü gibi bir dijital menü panelinde ekipler için daha az dağınıklık demektir.

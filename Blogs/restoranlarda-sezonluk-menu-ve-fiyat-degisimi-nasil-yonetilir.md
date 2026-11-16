@@ -102,7 +102,7 @@ Dördüncü hafta içerik hazırlığıdır. Ürün adı, kısa açıklama, aler
 
 Beşinci adım ekip brifingidir. Yeni sezon ürünü için personelin bir cümlelik anlatımı olmalıdır. “Bu hafta kabaklı mücver eklendi, yoğurt sosla geliyor” gibi kısa bilgi servis sırasında yeterlidir. Ekip ürünü tadarsa müşteriye daha rahat anlatır.
 
-Altıncı adım yayın günüdür. QR menü, kasa, paket servis kanalı, sosyal medya ve varsa kağıt duyuru aynı gün kontrol edilmelidir. En sık hata, dijital menünün güncel olup kasanın eski kalmasıdır. Bu durumda müşteri değil sistem hatalı görünür.
+Altıncı adım yayın günüdür. QR menü, kasa, paket servis kanalı, sosyal medya ve varsa kâğıt duyuru aynı gün kontrol edilmelidir. En sık hata, dijital menünün güncel olup kasanın eski kalmasıdır. Bu durumda müşteri değil sistem hatalı görünür.
 
 Sezon bittikten sonra da ürünleri kaldırma rutini gerekir. Satışı düşen, maliyeti artan veya tedariki bozulan ürünler menüde görünmeye devam etmemelidir. Dijital menü paneli bu geçişi kolaylaştırır; fakat hangi ürünün ne zaman çıkacağına yine işletmenin takvimi karar verir.
 

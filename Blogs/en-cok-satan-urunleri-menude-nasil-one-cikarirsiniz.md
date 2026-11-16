@@ -57,7 +57,7 @@ Paket ekranında ilk üç sıra fiilen sepeti belirler; çok satan kutusu veya m
 
 Ekip, hangi kanalda hangi ürünün üstte olduğunu bilmezse telefondaki sıra ile sözlü anlatım çakışır. Kısa bir garson brifingi, dijital vitrinin işe yaramasını kolaylaştırır.
 
-QR menü bağlantısı Instagram hikâyesinde veya masa üstü kartta aynı vitrinle buluştuğunda, misafir zaten “neyin popüler olduğunu” ekranda tekrar görür; kağıt menüyle birlikte kullanıyorsanız, kağıttaki sayfa sırası ile dijital üst sırayı bilerek hizalamak karışıklığı azaltır.
+QR menü bağlantısı Instagram hikâyesinde veya masa üstü kartta aynı vitrinle buluştuğunda, misafir zaten “neyin popüler olduğunu” ekranda tekrar görür; kâğıt menüyle birlikte kullanıyorsanız, kâğıttaki sayfa sırası ile dijital üst sırayı bilerek hizalamak karışıklığı azaltır.
 
 ## Öne çıkarma yöntemlerini kıyaslamak
 

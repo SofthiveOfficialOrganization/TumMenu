@@ -13,7 +13,7 @@ language: "tr-TR"
 
 Menü sayfası, misafirin masada veya yolda verdiği ilk kararı şekillendirir. Eksik bilgi, garsonu meşgul eder; yanlış beklenti, iade ve şikâyet riskini büyütür. Bu yüzden “güzel görünsün” hedefi tek başına yetmez; sayfa, sipariş öncesi soruların çoğunu kendi başına cevaplayabilmelidir.
 
-Aşağıdaki liste hem kağıt menünün ekran karşılığı hem de QR ile açılan dijital menü için düşünülebilir. Amaç basit: Misafir ne yediğini, ne kadar ödeyeğini ve menüdeki ürünün güncel olup olmadığını anlayabilsin.
+Aşağıdaki liste hem kâğıt menünün ekran karşılığı hem de QR ile açılan dijital menü için düşünülebilir. Amaç basit: Misafir ne yediğini, ne kadar ödeyeğini ve menüdeki ürünün güncel olup olmadığını anlayabilsin.
 
 ## İşletme kimliği ve güven için minimum bağlam
 

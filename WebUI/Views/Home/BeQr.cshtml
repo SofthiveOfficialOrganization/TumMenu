@@ -1,6 +1,6 @@
 @{
-    ViewData["Title"] = "Ücretsiz QR Menü Oluşturma ve QR Menü Sistemi";
-    ViewData["Description"] = "Restoran, kafe ve dükkanınız için ücretsiz QR menü oluşturun. TümMenü QR menü sistemiyle dijital menünüzü yayınlayın, ürün ve fiyatları panelden güncelleyin.";
+    ViewData["Title"] = "Ücretsiz QR Menü Oluştur";
+    ViewData["Description"] = "Restoranınız için ücretsiz QR menü oluşturun. Menünüzü yayınlayın, ürün ve fiyatları panelden güncelleyin; müşteriler telefon kamerasıyla menüyü açsın.";
     ViewData["OgImage"] = "/images/hero-illustration-business.webp";
 }
 
@@ -338,7 +338,7 @@
                         </span>
                         <h3 class="qr-roadmap__title">Ürünlerini Ekle</h3>
                     </div>
-                    <p class="qr-roadmap__desc">Her kategoriye ürünlerini ekle, açıklama ve fiyatını gir. Menün anında güncellenir, kağıt basımına gerek kalmaz.</p>
+                    <p class="qr-roadmap__desc">Her kategoriye ürün, açıklama ve fiyat ekle. Bilgileri panelden güncellediğinde müşterilerin menünün güncel hâlini aynı bağlantıdan görür.</p>
                 </div>
             </article>
 
@@ -395,7 +395,7 @@
                         </span>
                         <h3 class="qr-roadmap__title">Görselleri Yükle</h3>
                     </div>
-                    <p class="qr-roadmap__desc">Yemeklerinin fotoğrafını ekle, menüyü iştah açıcı hale getir. Görsel gören müşteri daha kolay karar verir, masa devir hızın artar.</p>
+                    <p class="qr-roadmap__desc">Ürün fotoğrafları ekleyerek müşterilerinin seçenekleri daha iyi karşılaştırmasına yardımcı ol.</p>
                 </div>
             </article>
 
@@ -448,7 +448,7 @@
                         </span>
                         <h3 class="qr-roadmap__title">Menünü Yayına Al</h3>
                     </div>
-                    <p class="qr-roadmap__desc">Her şeyi kontrol et, tek tıkla yayına al. Sonradan ürün eklemek, fiyat değiştirmek veya öğeyi gizlemek istersen anında yaparsın.</p>
+                    <p class="qr-roadmap__desc">Menünü kontrol edip yayına al. Daha sonra ürün, fiyat ve görünürlük bilgilerini panelden güncelleyebilirsin.</p>
                 </div>
             </article>
 
@@ -502,7 +502,7 @@
                         </span>
                         <h3 class="qr-roadmap__title">QR Kodunu Paylaş</h3>
                     </div>
-                    <p class="qr-roadmap__desc">Sana özel QR kodunu indir, masalara yapıştır veya sosyal medyada paylaş. Müşterilerin telefonlarından menüne anında ulaşır, sen de kağıt menüden kurtulursun.</p>
+                    <p class="qr-roadmap__desc">QR kodunu indirip masalarda veya sosyal medya profilinde paylaş. Müşterilerin telefon kameralarıyla menünü açar; sen ürün ve fiyatları panelden güncel tutarsın.</p>
                     <a href="/sss" class="qr-roadmap__btn">Daha Fazla Bilgi</a>
                 </div>
             </article>
@@ -567,26 +567,26 @@
             <article class="qr-benefit-card qr-benefit-card--primary">
                 <span class="qr-benefit-card__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-money")"></use></svg></span>
                 <h3>Yüksek Maliyet</h3>
-                <p>Menü basmak ve sürekli yenilemek pahalı. Dijital menü ile menü baskısına hiç para ödeme; güncellemeler anlık ve ücretsiz.</p>
-                <strong>Baskı ihtiyacı azalır</strong>
+                <p>Ürün veya fiyat değiştiğinde menünün tamamını yeniden bastırma ihtiyacın azalır. Menü içeriğini panelden güncel tut.</p>
+                <strong>Menüyü yeniden bastırma ihtiyacını azalt</strong>
             </article>
             <article class="qr-benefit-card">
                 <span class="qr-benefit-card__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-refresh")"></use></svg></span>
                 <h3>Zor Güncelleme</h3>
-                <p>Fiyat değişikliği için tüm menüleri yeniden basmak yerine menünü online panelden saniyeler içinde güncelle. Değişiklikler hemen yayınlanır.</p>
-                <strong>5 saniyede güncelle</strong>
+                <p>Fiyat değiştiğinde menünü çevrim içi panelden düzenle. Müşterilerin güncel menüyü aynı QR kod ve bağlantı üzerinden açar.</p>
+                <strong>Panelden güncelleme</strong>
             </article>
             <article class="qr-benefit-card">
                 <span class="qr-benefit-card__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-phone")"></use></svg></span>
                 <h3>Hijyen Sorunu</h3>
-                <p>Fiziksel menüler ellerde dolaşıyor, temizlik zor. Müşteriler kendi telefonlarından menüye erişir.</p>
-                <strong>Tamamen temassız</strong>
+                <p>Müşterilerin basılı menüyü paylaşmadan kendi telefonlarından menüne erişebilir.</p>
+                <strong>Kendi telefonundan erişim</strong>
             </article>
             <article class="qr-benefit-card">
                 <span class="qr-benefit-card__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-doc")"></use></svg></span>
                 <h3>Sınırlı Alan</h3>
-                <p>Kağıt menüde yer sınırlı, tüm bilgileri sığdıramazsın. Fotoğraflar, açıklamalar, alerjen bilgileri, sosyal medya linkleri ve daha fazlası tek sayfada yer alabilir.</p>
-                <strong>Sınırsız bilgi</strong>
+                <p>Menü sayfanda ürün fotoğrafları, açıklamalar ve sosyal bağlantılar gibi ek bilgileri sunabilirsin.</p>
+                <strong>Daha fazla ürün bilgisi</strong>
             </article>
         </div>
     </div>
@@ -598,7 +598,7 @@
             <div class="qr-guides__intro">
                 <h2 id="qr-guides-heading" class="section__title">QR menüye geçmeden önce okuyun</h2>
                 <p class="section__subtitle">
-                    Kurulum, kağıt menü karşılaştırması ve müşteri deneyimi hakkında hazırladığımız rehberler,
+                    Kurulum, kâğıt menü karşılaştırması ve müşteri deneyimi hakkında hazırladığımız rehberler,
                     işletmeniz için doğru geçiş planını oluşturmanıza yardımcı olur.
                 </p>
                 <a class="btn btn--primary" href="/blog">Tüm rehberleri gör</a>
@@ -625,8 +625,8 @@
                     <span class="qr-guide-item__icon" aria-hidden="true"><svg class="tm-icon"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-star")"></use></svg></span>
                     <span>
                         <strong>Karşılaştırma</strong>
-                        <small>QR mı, kağıt mı?</small>
-                        <em>QR menü ve kağıt menünün maliyet, hijyen ve müşteri deneyimi farklarını inceleyin.</em>
+                        <small>QR mı, kâğıt mı?</small>
+                        <em>QR menü ve kâğıt menünün maliyet, hijyen ve müşteri deneyimi farklarını inceleyin.</em>
                     </span>
                 </a>
                 <a class="qr-guide-item" href="/blog/qr-menu-musteri-deneyimini-nasil-iyilestirir">
@@ -678,7 +678,7 @@
                 <div class="stat-card__icon"><svg class="tm-icon tm-icon--xl" aria-hidden="true"><use href="@($"{Url.Content("~/assets/icons/tm-sprite.svg")}#icon-globe")"></use></svg></div>
                 <div class="stat-card__number" data-count="100">0</div>
                 <div class="stat-card__label">% Çevre Dostu</div>
-                <p class="stat-card__desc">Kağıt israfını tamamen ortadan kaldır</p>
+                <p class="stat-card__desc">Kâğıt israfını azaltmaya yardımcı olur</p>
             </div>
         </div>
     </div>

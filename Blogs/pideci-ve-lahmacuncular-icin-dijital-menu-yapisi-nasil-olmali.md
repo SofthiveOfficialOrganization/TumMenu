@@ -11,7 +11,7 @@ language: "tr-TR"
 
 # Pideci ve Lahmacuncular İçin Dijital Menü Yapısı Nasıl Olmalı?
 
-Pide ve lahmacun mutfağı hızlı döner: tepsi çıkar, fırın dolu, paket kurye kapıda. Kağıt menüde “hepsi bir arada” işe yararken, telefonda aynı liste dağılır; misafir “acılı mı”, “tek porsiyon mu”, “içinde ne var” diye sorarken kasa telefonu meşgul kalır. Dijital menü yapısı, bu soruları ekranda cevaplayacak şekilde kurgulanmalıdır.
+Pide ve lahmacun mutfağı hızlı döner: tepsi çıkar, fırın dolu, paket kurye kapıda. Kâğıt menüde “hepsi bir arada” işe yararken, telefonda aynı liste dağılır; misafir “acılı mı”, “tek porsiyon mu”, “içinde ne var” diye sorarken kasa telefonu meşgul kalır. Dijital menü yapısı, bu soruları ekranda cevaplayacak şekilde kurgulanmalıdır.
 
 İyi bir yapı; fırın ürünleri, açık ara sıcaklar, soğuk mezeler ve içecekleri birbirinin önüne geçirmeden sıralar. Amaç uzun hikâye yazmak değil, siparişin mutfağa düzgün düşmesidir.
 
@@ -102,7 +102,7 @@ Dördüncü bilgi yan ürün düzenidir. Ayran, şalgam, salata, turşu, ezme ve
 
 Beşinci bilgi görseldir. Pide ve lahmacunda fotoğraf çok güçlüdür, fakat gerçek porsiyonla uyumsuz görsel hızlı şikâyet getirir. Fotoğraf kullanılıyorsa servis tabağı, hamur kalınlığı ve malzeme yoğunluğu ürüne yakın olmalıdır. Temsilî görsel kullanılıyorsa bunu belirtmek daha güvenlidir.
 
-Altıncı bilgi fiyat güncelliğidir. Un, et, peynir ve enerji maliyeti sık değiştiği için pideci menülerinde fiyatlar daha hızlı eskir. Kağıt menüde eski fiyat kalması kasada tartışma çıkarır. QR menüde fiyatı güncellemek kolaydır, ama kasa ve paket kanalı da aynı gün kontrol edilmelidir.
+Altıncı bilgi fiyat güncelliğidir. Un, et, peynir ve enerji maliyeti sık değiştiği için pideci menülerinde fiyatlar daha hızlı eskir. Kâğıt menüde eski fiyat kalması kasada tartışma çıkarır. QR menüde fiyatı güncellemek kolaydır, ama kasa ve paket kanalı da aynı gün kontrol edilmelidir.
 
 Son kontrol yoğun saat provasıdır. Cuma akşamı, öğle arası veya maç günü gibi yoğun zamanlarda menü en basit haliyle çalışmalıdır. Müşteri ürünü buluyor mu, fiyatı görüyor mu, acılı/acısız seçeneği anlaşılıyor mu? Bu sorulara evet diyorsanız menü yapısı sahaya hazırdır.
 

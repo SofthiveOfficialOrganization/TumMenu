@@ -11,7 +11,7 @@ language: "tr-TR"
 
 # QR Menü Kullanmak Restoranlara Ne Kazandırır? 10 Somut Avantaj
 
-Fiyat değişti, malzeme gelmedi, bir ürün çıktı; siz telefonu kulağa sıkıştırmış, mutfak kapısında beklerken “şu an menüde hangi fiyat yazıyor?” diye soruyorsunuz. Masadaki kağıt menü ise dünkü kampanyayı, yanlış porsiyon notunu veya stokta olmayan bir ürünü hâlâ gösteriyor. Bu da hem personel zamanını hem de müşterinin kafasındaki netliği yiyor.
+Fiyat değişti, malzeme gelmedi, bir ürün çıktı; siz telefonu kulağa sıkıştırmış, mutfak kapısında beklerken “şu an menüde hangi fiyat yazıyor?” diye soruyorsunuz. Masadaki kâğıt menü ise dünkü kampanyayı, yanlış porsiyon notunu veya stokta olmayan bir ürünü hâlâ gösteriyor. Bu da hem personel zamanını hem de müşterinin kafasındaki netliği yiyor.
 
 QR menü burada “şık bir dokunuş” değil, günlük işin içine oturan pratik bir yöntem. Müşteri uygulama indirmez; telefon kamerasıyla linke gider. Siz de ürün adı, fiyat, açıklama, porsiyon, görsel, vegan veya vejetaryen etiketi, hazırlık süresi ve alerjenle ilgili bilgilendirme alanlarını düzenli tutabilirsiniz. Alerjen tarafında net hukuki veya tıbbi iddia vermek yerine, menüde dürüst ve güncel bir bilgilendirme sunmak işletmenin sorumluluğudur; QR menü bu bilgiyi tek merkezde toplamayı kolaylaştırır.
 
@@ -51,11 +51,11 @@ Bu üç örnekte ortak nokta şu: doğru bilgi, doğru yerde ve tek kaynakta dur
 
 **10) Müşteri uygulama indirmeden menüye ulaşır.** Kurulum bariyeri düşük olduğu için özellikle turist, yaşlı müşteri veya hızlı karar veren grup için sürtünme azalır.
 
-## Kağıt menü ile dijital menü: masada ne fark eder?
+## Kâğıt menü ile dijital menü: masada ne fark eder?
 
 Aşağıdaki tablo, karar verirken kafa karışıklığını azaltmak içindir. Rakamlar işletmeden işletmeye değişir; ama iş yükünün nerede biriktiğini göstermek için yeterli.
 
-| Konu | Kağıt menü | Dijital menü (QR ile) |
+| Konu | Kâğıt menü | Dijital menü (QR ile) |
 | --- | --- | --- |
 | Fiyat güncelleme | Baskı / sticker / kalemle düzeltme | Panelden hızlı düzenleme |
 | Şube farkları | Her şubeye ayrı baskı riski | Şube bazlı içerik yönetimi |
@@ -115,7 +115,7 @@ Bu öncelikleri yazılı tutmak, ekibin QR menüyü sadece teknoloji olarak gör
 
 **Alerjen alanını boş bırakıp “her şey güvenli” hissi vermek.** Bu alanda iddialı konuşmak yerine, net ve güncel bilgilendirme hedeflenmelidir.
 
-**Tek kanaldan yönetmeyi reddetmek.** Panel, Excel, WhatsApp grubu ve kağıt üzerinde ayrı ayrı liste tutmak hataları çoğaltır.
+**Tek kanaldan yönetmeyi reddetmek.** Panel, Excel, WhatsApp grubu ve kâğıt üzerinde ayrı ayrı liste tutmak hataları çoğaltır.
 
 ## Yayına çıkmadan önce kontrol listesi
 

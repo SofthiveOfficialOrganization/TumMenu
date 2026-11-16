@@ -71,7 +71,7 @@ Paket uygulamalarında komisyon ve kampanya nedeniyle masa fiyatıyla birebir ö
 
 Her şubeye aynı Excel’i gönderip “istediğin gibi düzenle” demek, kısa vadede rahat görünür; orta vadede markayı dağınık hale getirir. Yetkisiz fiyat oyunu ve kasa indirimleri menü ile çakışır.
 
-“QR güncel, kağıt eski” durumunu rutin haline getirmek müşteriyi yanıltır. Basılı materyal kullanıyorsanız ya tarih ve yönlendirme koyun ya da basılıyı minimuma indirin.
+“QR güncel, kâğıt eski” durumunu rutin haline getirmek müşteriyi yanıltır. Basılı materyal kullanıyorsanız ya tarih ve yönlendirme koyun ya da basılıyı minimuma indirin.
 
 Farkı gizlemeye çalışmak yerine kısa ve doğru açıklamayı tercih edin. Uzun özür metinleri gereksiz; net bilgi daha çok işe yarar.
 
