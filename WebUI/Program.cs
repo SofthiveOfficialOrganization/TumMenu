@@ -252,6 +252,8 @@ app.UseStaticFiles(new StaticFileOptions
 
 app.UseRouting();
 
+app.MapGet("/.well-known/tpseo-verification.txt", () => Results.Text("tpseo-verify-9cf0fe15f40f04d61ebc435725af4595", "text/plain"));
+
 app.Use(async (context, next) =>
 {
     var path = context.Request.Path.Value ?? string.Empty;
