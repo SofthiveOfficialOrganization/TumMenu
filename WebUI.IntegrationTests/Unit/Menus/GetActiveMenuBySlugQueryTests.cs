@@ -87,7 +87,7 @@ public class GetActiveMenuBySlugQueryTests
 			await _db.CategoryLibraryItems.AddAsync(libraryItem);
 			await _db.Categories.AddAsync(subCategory);
 
-			for (var productIndex = 0; productIndex < 3; productIndex++)
+			for (var productIndex = 0; productIndex < 4; productIndex++)
 			{
 				await _db.Products.AddAsync(new Product
 				{
@@ -97,7 +97,7 @@ public class GetActiveMenuBySlugQueryTests
 					Slug = $"product-{categoryIndex}-{productIndex}",
 					BasePrice = 10,
 					SortOrder = productIndex,
-					IsActive = true
+					IsActive = productIndex < 3
 				});
 			}
 		}
@@ -110,13 +110,13 @@ public class GetActiveMenuBySlugQueryTests
 
 		var rootCategory = result.Categories.Should().ContainSingle().Subject;
 		rootCategory.Products.Should().BeEmpty();
-		rootCategory.SubCategories.Should().HaveCount(3);
+		rootCategory.SubCategories.Should().HaveCount(3).And.OnlyContain(c => c.Products.Count == 0 && c.ActiveProductCount == 3);
 		CountActiveProducts(rootCategory).Should().Be(9);
 	}
 
 	private static int CountActiveProducts(CategoryDTO category)
 	{
-		var directProductCount = category.Products.Count(p => p.IsActive);
+		var directProductCount = category.ActiveProductCount;
 		var subCategoryProductCount = category.SubCategories.Where(c => c.IsActive).Sum(CountActiveProducts);
 
 		return directProductCount + subCategoryProductCount;

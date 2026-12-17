@@ -421,7 +421,7 @@
 @functions {
     private static int CountActiveProducts(CategoryDTO category)
     {
-        var directProductCount = category.Products?.Count(p => p.IsActive) ?? 0;
+        var directProductCount = category.ActiveProductCount;
         var subCategoryProductCount = category.SubCategories?.Where(c => c.IsActive).Sum(CountActiveProducts) ?? 0;
 
         return directProductCount + subCategoryProductCount;

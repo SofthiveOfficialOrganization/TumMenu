@@ -70,9 +70,9 @@ public class GetProductBySlugHandler(
 			.Include(c => c.Menu)
 				.ThenInclude(m => m.MenuDesign)
 			.Include(c => c.CategoryLibraryItem)
-			.Include(c => c.Products.Where(p => p.IsActive))
+			.Include(c => c.Products.Where(p => p.IsActive && p.Slug == req.ProductSlug))
 				.ThenInclude(p => p.Medias)
-			.Include(c => c.Products.Where(p => p.IsActive))
+			.Include(c => c.Products.Where(p => p.IsActive && p.Slug == req.ProductSlug))
 				.ThenInclude(p => p.Prices)
 			.FirstOrDefaultAsync(
 				c => c.IsActive &&

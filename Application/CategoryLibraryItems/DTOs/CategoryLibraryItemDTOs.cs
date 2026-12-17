@@ -26,5 +26,6 @@ public sealed class CategoryDTO : BaseDTO
 
 	public int SortOrder { get; set; }
 	public bool IsActive { get; set; }
+	public int ActiveProductCount { get; set; }
 	public ICollection<ProductDTO> Products { get; set; } = [];
 }
