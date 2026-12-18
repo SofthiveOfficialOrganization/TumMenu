@@ -112,6 +112,13 @@ public class GetActiveMenuBySlugQueryTests
 		rootCategory.Products.Should().BeEmpty();
 		rootCategory.SubCategories.Should().HaveCount(3).And.OnlyContain(c => c.Products.Count == 0 && c.ActiveProductCount == 3);
 		CountActiveProducts(rootCategory).Should().Be(9);
+
+		var categories = new GetCategoryBySlugHandler(Repo<Store>(), Repo<Category>());
+		var page = await categories.Handle(new(company.Slug, store.Slug, "x"), CancellationToken.None);
+		page.SubCategories.Should().HaveCount(3).And.OnlyContain(c => c.ProductCount == 3);
+		var child = await categories.Handle(new(company.Slug, store.Slug, "a"), CancellationToken.None);
+		child.Products.Should().HaveCount(3);
+		child.ParentCategorySlug.Should().Be("x");
 	}
 
 	private static int CountActiveProducts(CategoryDTO category)

@@ -60,37 +60,51 @@ public sealed class CategoryProductItemDTO
 
 public class GetCategoryBySlugHandler(
 	IRepository<Store> repoStore,
-	IRepository<Menu> repoMenu,
 	IRepository<Category> repoCategory
 ) : IRequestHandler<GetCategoryBySlugQuery, CategoryPageDTO>
 {
 	public async Task<CategoryPageDTO> Handle(GetCategoryBySlugQuery req, CancellationToken ct)
 	{
 		var store = await repoStore.Query()
-			.Include(s => s.Company)
-			.FirstOrDefaultAsync(
-				s => s.Slug == req.StoreSlug && s.Company.Slug == req.CompanySlug,
-				ct);
+			.Where(s => s.Slug == req.StoreSlug && s.Company.Slug == req.CompanySlug)
+			.Select(s => new
+			{
+				s.Id, s.Slug, s.Title,
+				CompanySlug = s.Company.Slug,
+				CompanyName = s.Company.Title,
+				s.ShowRepresentativeImagesDisclaimer,
+				s.ShowPricesOnMenu,
+				s.ShowMenuButton,
+				MenuId = s.Menus.Where(m => m.Status == MenuStatus.Active)
+					.OrderBy(m => m.CreatedAt)
+					.Select(m => (Guid?)m.Id).FirstOrDefault()
+					?? s.Company.Menus.Where(m => m.Status == MenuStatus.MainMenu)
+						.OrderByDescending(m => m.Id == s.Company.DefaultMainMenuId)
+						.ThenBy(m => m.CreatedAt)
+						.Select(m => (Guid?)m.Id).FirstOrDefault()
+			})
+			.FirstOrDefaultAsync(ct);
 
 		if (store is null)
 			throw new NotFoundAppException("Dükkan bulunamadı.");
 
-		var menuId = await ResolveMenuIdAsync(store, ct);
+		var menuId = store.MenuId;
 
 		if (menuId is null)
 			throw new NotFoundAppException("Bu dükkan için aktif bir menü bulunamadı.");
 
 		var categoryData = await repoCategory.Query()
+			.AsSplitQuery()
 			.Where(c => c.IsActive &&
 			           c.CategoryLibraryItem.Slug == req.CategorySlug &&
 			           c.MenuId == menuId.Value)
 			.Select(c => new CategoryPageDTO
 			{
-				CompanySlug = store.Company.Slug,
+				CompanySlug = store.CompanySlug,
 				StoreSlug = store.Slug,
 				StoreId = store.Id,
 				StoreName = store.Title,
-				CompanyName = store.Company.Title,
+				CompanyName = store.CompanyName,
 				CategorySlug = c.CategoryLibraryItem.Slug,
 				CategoryTitle = c.CategoryLibraryItem.Title,
 				CategoryId = c.Id,
@@ -144,36 +158,5 @@ public class GetCategoryBySlugHandler(
 			throw new NotFoundAppException("Kategori bulunamadı.");
 
 		return categoryData;
-	}
-
-	private async Task<Guid?> ResolveMenuIdAsync(Store store, CancellationToken ct)
-	{
-		var activeStoreMenuId = await repoMenu.Query()
-			.Where(m => m.StoreId == store.Id && m.Status == MenuStatus.Active)
-			.OrderBy(m => m.CreatedAt)
-			.Select(m => (Guid?)m.Id)
-			.FirstOrDefaultAsync(ct);
-
-		if (activeStoreMenuId.HasValue)
-			return activeStoreMenuId.Value;
-
-		if (store.Company.DefaultMainMenuId.HasValue)
-		{
-			var defaultMainMenuId = await repoMenu.Query()
-				.Where(m => m.Id == store.Company.DefaultMainMenuId.Value &&
-				            m.CompanyId == store.Company.Id &&
-				            m.Status == MenuStatus.MainMenu)
-				.Select(m => (Guid?)m.Id)
-				.FirstOrDefaultAsync(ct);
-
-			if (defaultMainMenuId.HasValue)
-				return defaultMainMenuId.Value;
-		}
-
-		return await repoMenu.Query()
-			.Where(m => m.CompanyId == store.Company.Id && m.Status == MenuStatus.MainMenu)
-			.OrderBy(m => m.CreatedAt)
-			.Select(m => (Guid?)m.Id)
-			.FirstOrDefaultAsync(ct);
 	}
 }

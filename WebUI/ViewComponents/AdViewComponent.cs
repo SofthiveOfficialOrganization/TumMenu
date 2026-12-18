@@ -1,3 +1,4 @@
+using Application.Ads.DTOs;
 using Application.Ads.Queries;
 using MediatR;
 using Microsoft.Extensions.Configuration;
@@ -16,7 +17,14 @@ public class AdViewComponent(IMediator mediator, IConfiguration configuration) :
             return Content(string.Empty);
         }
 
-        var activeAd = await mediator.Send(new GetActiveAdBySlotKeyQuery(slotKey));
+        var key = (typeof(AdViewComponent), slotKey);
+        if (HttpContext.Items[key] is not List<AdPlacementDTO> placements)
+        {
+            placements = await mediator.Send(new GetActiveAdBySlotKeyQuery(slotKey), HttpContext.RequestAborted);
+            HttpContext.Items[key] = placements;
+        }
+
+        var activeAd = placements.Count == 0 ? null : placements[Random.Shared.Next(placements.Count)];
         return View(activeAd);
     }
 }
